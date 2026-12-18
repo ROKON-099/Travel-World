@@ -1,0 +1,66 @@
+:root {
+  --brand-orange: #f99b1c;
+  --brand-orange-hover: #e0860e;
+}
+
+.brand-text {
+  color: var(--brand-orange) !important;
+}
+
+/* Navbar Buttons */
+.login-nav-btn,
+.brand-btn {
+  background-color: var(--brand-orange);
+  color: #fff;
+  border: none;
+}
+
+.login-nav-btn:hover,
+.brand-btn:hover {
+  background-color: var(--brand-orange-hover);
+  color: #fff;
+}
+
+.btn.reg-btn {
+  --bs-btn-font-size: 20px;
+  font-size: 20px;
+  color: #212529;
+}
+
+/* Left Banner Image */
+.banner-img {
+  max-height: 620px;
+  object-fit: cover;
+}
+
+/* Form Sizing & Orange Focus Border */
+.form-wrapper {
+  max-width: 400px;
+}
+
+.custom-input:focus {
+  border-color: var(--brand-orange);
+  box-shadow: 0 0 0 0.2rem rgba(249, 155, 28, 0.2);
+}
+
+/* Social Icon Boxes */
+.social-btn {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+}
+
+.social-btn:hover {
+  background-color: #e9ecef;
+}
+
+/* Bottom Vector Sizing */
+.vector-img {
+  max-height: 85px;
+  width: auto;
+}
+
+.vector-img-1{
+  position:relative;
+  left:-35px;
+  top:-10px;
+}
